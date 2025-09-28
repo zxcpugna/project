@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Slab:wght@100..900&family=Suez+One&display=swap');
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    background-color: #f0f0f0;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff;
+    padding: 20px;
+    border: 8px;
+    box-shadow: 0 0 10px rgb(0,0,0,0.1);
+}
+h2 {
+    text-align: center; /* Центрирование заголовка */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрирование элементов формы */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Тень для стиля */
+}
+
+label {
+    margin: 10px 0; /* Отступы для меток */
+    text-align: center; /* Центрирование текста меток */
+}
+
+input[type="text"], input[type="password"] {
+    padding: 8px;
+    width: 200px; /* Фиксированная ширина полей */
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center; /* Центрирование текста в полях */
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3; /* Эффект при наведении */
+}
+
+p {
+    color: red;
+    text-align: center; /* Центрирование сообщения об ошибке */
+}
+input[type="text"], input[type="password"] {
+    padding: 8px;
+    width: 200px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+    font-family: 'Roboto Slab', Arial, sans-serif;
+    font-size: 16px;
+    text-transform: lowercase; /* Важная строка для преобразования текста в нижний регистр */
+}
